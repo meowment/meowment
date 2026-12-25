@@ -30,3 +30,5 @@
 <div align="center">
   <div style="display: flex; align-items: flex-start;">
 
+    <iframe src="https://github.com/sponsors/meowment/button" title="Sponsor meowment" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe>
+
