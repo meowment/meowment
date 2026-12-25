@@ -9,7 +9,8 @@
 ## I'm an independent security researcher, node runner and testnet enthusiast for blockchain projects. 
  
 
-<iframe src="https://github.com/sponsors/meowment/button" title="Sponsor meowment" height="32" width="114" style="border: 0; border-radius: 8;"></iframe>
+[![Sponsor meowment](https://img.shields.io/badge/Sponsor-meowment-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/meowment)
+
   
 <div align="center">
   <div style="display: flex; align-items: flex-start;">
